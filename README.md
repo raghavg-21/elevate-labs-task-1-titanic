@@ -1,6 +1,6 @@
 # Titanic data cleaning and preprocessing
 
-Elevate Labs AI & ML Internship, Task 1. This notebook prepares passenger records for analysis using pandas and Matplotlib.
+Task 1. This notebook prepares passenger records for analysis using pandas and Matplotlib.
 
 ## Cleaning decisions
 
